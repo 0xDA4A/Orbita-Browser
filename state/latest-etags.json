@@ -70,5 +70,11 @@
     "windows": "4a60bdb058b0a4b8103bc96f9ffcf19b-80",
     "macos_intel": "ddddda1bd7cc7e43b59324480420ead4-80",
     "macos_arm": "baebf44523a007019904c3bc96e9260c-75"
+  },
+  "v158": {
+    "linux": "ccee4ae15df31ebd534fff2c689e3fc1-80",
+    "windows": "89aefe1a394580c965e79b37488ba25f-81",
+    "macos_intel": "ea9296bb4dafaa57b5709dcc7bfad199-81",
+    "macos_arm": "d35e45cf73299ac1438cbb9b7ed4615e-76"
   }
 }
